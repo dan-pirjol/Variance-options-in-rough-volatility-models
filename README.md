@@ -22,7 +22,7 @@ Section 4.3 presents a test for these predictions by comparing with a direct num
 
 ## Additional testing
 
-*Additional tests.* A linear model for the implied volatility which is consistent with Proposition 4.1 has the form
+*Monte Carlo tests.* A linear model for the implied volatility which is consistent with Proposition 4.1 has the form
 
 $$\sigma_{BS}^{\rm lin}(K,T) = T^{H-1/2} (a(H) + b(H) y)$$.  (1)
 
