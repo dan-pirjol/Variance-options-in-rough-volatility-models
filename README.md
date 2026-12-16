@@ -32,11 +32,11 @@ Here we compare the predictions from this model with the Monte Carlo simulation 
 
 The plots below compare the MC results from their Figure 2 against the results from (1). For added clarity, only several maturities are shown. The dots were extracted from Figure 2 of their paper with Claude. 
 
-**Case 1: $H<1/2$. The maturity dependence is given by the $T^{H-1/2}$ factor in (1).
+**Case 1: $H<1/2$**. The maturity dependence is given by the $T^{H-1/2}$ factor in (1).
 
 <img width="645" height="488" alt="figure1" src="https://github.com/user-attachments/assets/e861cd80-9987-4d70-b834-b1215ef0ac5c" />
 
-**Case 2: $H=1/2$. For the Markovian case the maturity dependence cancels out at leading order. For this case, the asymptotic implied volatility is known exactly from that for Asian options in the Black-Scholes model. Also, the $O(T)$ subleading contribution to the implied volatility is known from [Subleading corrections to the Asian implied volatility in the Black-Scholes model](https://arxiv.org/abs/2407.05142).  The comparison with the MC simulation is shown below.
+**Case 2: $H=1/2$**. For the Markovian case the maturity dependence cancels out at leading order. For this case, the asymptotic implied volatility is known exactly from that for Asian options in the Black-Scholes model. Also, the $O(T)$ subleading contribution to the implied volatility is known from [Subleading corrections to the Asian implied volatility in the Black-Scholes model](https://arxiv.org/abs/2407.05142).  The comparison with the MC simulation is shown below.
 
 <img width="604" height="408" alt="figure2" src="https://github.com/user-attachments/assets/65d4ab4b-3424-4a32-8ae5-0e9e60842c83" />
 
