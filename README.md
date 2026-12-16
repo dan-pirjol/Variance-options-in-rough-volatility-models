@@ -25,7 +25,7 @@ The Mathematica code used to produce Figure 1 in the paper is attached (*RateFun
 
 *Monte Carlo tests.* A linear model for the implied volatility which is consistent with Proposition 4.1 has the form
 
-$$\sigma_{BS}^{\rm lin}(K,T) = T^{H-1/2} (a(H) + b(H) y)$$.  (1)
+$$\sigma_{BS}^{\rm lin}(K,T) = T^{H-1/2} (a(H) + b(H) y)$$.        (1)
 
 where the coefficients $a(H),b(H)$ are calculable. 
 
@@ -39,7 +39,7 @@ The plots below compare the MC results from their Figure 2 against the results f
 
 **Case 2: $H=1/2$**. For the Markovian case the maturity dependence cancels out at leading order. For this case, the asymptotic implied volatility is known exactly from that for Asian options in the Black-Scholes model and the higher order terms in log-moneyness are known to all orders. Keeping 4 terms in the expansion is sufficiently accurate.
 
-$$ \sigma_{BS}(K) = \frac{\eta}{\sqrt3} \Big( 1 + \frac{1}{10} y - \frac{23}{2100} y^2 + \frac{1}{3500} y^3 + O(y^4) \Big)$$
+$$ \sigma_{BS}(K,0) = \frac{\eta}{\sqrt3} \Big( 1 + \frac{1}{10} y - \frac{23}{2100} y^2 + \frac{1}{3500} y^3 + O(y^4) \Big)$$
 
 Maturity dependence is introduced only at subleading order in $T$, which corresponds to the higher order terms in the expansion $\sigma_{BS}(K,T) = \sigma_{BS}^{(0)}(K) + \sigma_{BS}^{(1)}(K) T + O(T^2)$. The $O(T)$ term is known from [Subleading corrections to the Asian implied volatility in the Black-Scholes model](https://arxiv.org/abs/2407.05142).  The comparison with the MC simulation is shown below.
 
