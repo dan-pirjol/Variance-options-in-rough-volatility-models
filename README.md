@@ -29,7 +29,7 @@ $$\sigma_{BS}^{\rm lin}(K,T) = T^{H-1/2} (a(H) + b(H) y)$$.  (1)
 
 where the coefficients $a(H),b(H)$ are calculable. 
 
-Here we compare the predictions from this model with the Monte Carlo simulation of Lacombe, Muguruza, Stone (2021), [Asymptotics of volatility derivatives in multi-factor rough volatility models](https://arxiv.org/abs/1903.02833) on the case of the 1-component rough Bergomi model with $\eta=2$. In Figure 2 of their paper they present a similar comparison. 
+Here we compare the predictions from this model with the Monte Carlo simulation of Lacombe, Muguruza, Stone (2021), [Asymptotics of volatility derivatives in multi-factor rough volatility models](https://arxiv.org/abs/1903.02833) on the case of the 1-component rough Bergomi model with $\eta=2$. They present a similar comparison in Figure 2 of their paper. 
 
 The plots below compare the MC results from their Figure 2 against the results from (1). For added clarity, only several maturities are shown. The dots were extracted from Figure 2 of their paper with Claude. 
 
