@@ -11,11 +11,11 @@ The paper considers stochastic volatility models of the form $dS_t = S_t \sigma(
 
 The $N$-component mixed rough Bergomi model is obtained by taking $$\sigma^2(y) = v_0 \sum_{i=1}^N w_i e^{\eta_i y}$$ where the weights are normalized as $\sum_{i=1}^N w_i=1$.
 
-Section 3 presents short maturity predictions for the implied volatility of options on realized variance in a model driven by a RL stochastic process. The short maturity asymptotics of the option prices is expressed in terms of a rate function $J(K)$ which is given by the solution of a variational problem. This variational problem can be solved analytically in an expansion in log-moneyness $y=\log(K/K_{ATM})$, giving an expansion for the rate function of the form $J_V(K) = j_2 y^2 + j_3 y^3 + O(y^4)$. This expansion can be translated into a prediction for the implied volatility of variance options
+Section 4 presents short maturity predictions for the implied volatility of options on realized variance in a model driven by a RL stochastic process. The short maturity asymptotics of the option prices is expressed in terms of a rate function $J(K)$ which is given by the solution of a variational problem. This variational problem can be solved analytically in an expansion in log-moneyness $y=\log(K/K_{ATM})$, giving an expansion for the rate function of the form $J_V(K) = j_2 y^2 + j_3 y^3 + O(y^4)$. This expansion can be translated into a prediction for the implied volatility of variance options
 
 $$\sigma_{BS}(K,T) = \sigma_{ATM}(T) + s(T) y + O(y^2)$$
 
-Proposition 4.1 gives the short maturity asymptotics $T\to 0$ for the ATM vol and skew $\sigma_{ATM}(T),s(T)$ in analytical form.
+Proposition 4.1 gives the short maturity asymptotics $T\to 0$ for the ATM vol and skew $\sigma_{ATM}(T),s(T)$ in analytical form. The results reproduce and simplify the predictions of [Alos, Garcia-Lorite and Muguruza (2018)](https://arxiv.org/abs/1808.03610).
 
 Section 4.3 presents a test for these predictions by comparing with a direct numerical solution of the variational problem by discretization with n=5,10,20,40 points. 
 The Mathematica code used to produce Figure 1 in the paper is attached (*RateFunctionNumericalOptimization.nb*)
