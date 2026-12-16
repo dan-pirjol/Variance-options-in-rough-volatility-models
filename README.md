@@ -17,7 +17,8 @@ $$\sigma_{BS}(K,T) = \sigma_{ATM}(T) + s(T) y + O(y^2)$$
 
 Proposition 4.1 gives the short maturity asymptotics $T\to 0$ for the ATM vol and skew $\sigma_{ATM}(T),s(T)$ in analytical form.
 
-Section 4.3 presents a test for these predictions by comparing with a direct numerical solution of the variational problem. 
+Section 4.3 presents a test for these predictions by comparing with a direct numerical solution of the variational problem by discretization with n=5,10,20,40 points. 
+The Mathematica code used to produce Figure 1 in the paper is attached (*RateFunctionNumericalOptimization.nb*)
 
 
 ## Additional testing
