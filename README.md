@@ -41,7 +41,7 @@ The plots below compare the MC results from their Figure 2 against the results f
 
 $$ \sigma_{BS}(K) = \frac{\eta}{\sqrt3} \Big( 1 + \frac{1}{10} y - \frac{23}{2100} y^2 + \frac{1}{3500} y^3 + O(y^4) \Big)$$
 
-Also, the $O(T)$ subleading contribution to the implied volatility is known from [Subleading corrections to the Asian implied volatility in the Black-Scholes model](https://arxiv.org/abs/2407.05142).  The comparison with the MC simulation is shown below.
+Maturity dependence is introduced only at subleading order in $T$, which corresponds to the higher order terms in the expansion $\sigma_{BS}(K,T) = \sigma_{BS}^{(0)}(K) + \sigma_{BS}^{(1)}(K) T + O(T^2)$. The $O(T)$ term is known from [Subleading corrections to the Asian implied volatility in the Black-Scholes model](https://arxiv.org/abs/2407.05142).  The comparison with the MC simulation is shown below.
 
 <img width="604" height="408" alt="figure2" src="https://github.com/user-attachments/assets/65d4ab4b-3424-4a32-8ae5-0e9e60842c83" />
 
